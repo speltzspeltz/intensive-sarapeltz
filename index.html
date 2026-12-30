@@ -97,9 +97,9 @@ h2+.lead{margin-top:16px}.get .two{align-items:start}.also{margin:30px 0 0;font-
 .hero{position:relative;overflow:hidden}.hero .in{position:relative;z-index:1}
 .hero h1 .nb{display:inline;font:inherit;color:inherit;margin:0;white-space:nowrap}.hero h1{max-width:870px;padding-bottom:.12em;background:linear-gradient(100deg,#341566 8%,#5a2fb8 34%,#0f6f6d 58%,#3b1c86 82%,#14696b 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .bot{position:absolute;height:auto}
-.b1{width:150px;left:2.5%;top:52px;transform:rotate(-8deg)}.b2{width:140px;left:5.5%;bottom:250px}.b3{width:136px;right:3%;top:70px;transform:rotate(6deg)}.b4{width:142px;right:4.5%;bottom:270px;transform:rotate(-10deg)}.b5{width:124px;left:17%;bottom:84px;transform:rotate(-6deg)}
-@media(max-width:1180px){.bot{width:92px}.b1,.b2{left:10px}.b3,.b4{right:10px}.b1,.b3{top:14px}.b2,.b4{bottom:120px}.b5{display:none}}
-@media(max-width:760px){.hero{padding-bottom:128px}.b3,.b4{display:none}.b1,.b2,.b5{display:block;width:78px;top:auto;bottom:40px}.b2{left:10%}.b1{left:calc(50% - 38px);width:74px}.b5{left:auto;right:10%;width:72px}}
+.b1{width:150px;left:2.5%;top:52px;transform:rotate(-8deg)}.b2{width:140px;left:5.5%;bottom:250px}.b3{width:136px;right:3%;top:70px;transform:rotate(6deg) scaleX(-1)}.b4{width:142px;right:4.5%;bottom:270px;transform:rotate(-10deg) scaleX(-1)}.b5{width:124px;left:17%;bottom:84px;transform:rotate(-6deg)}.b6{width:138px;right:16%;bottom:78px;transform:rotate(6deg) scaleX(-1)}
+@media(max-width:1180px){.bot{width:92px}.b1,.b2{left:10px}.b3,.b4{right:10px}.b1,.b3{top:14px}.b2,.b4{bottom:120px}.b5,.b6{display:none}}
+@media(max-width:760px){.hero{padding-bottom:128px}.b3,.b4{display:none}.b1,.b2,.b5{display:block;width:78px;top:auto;bottom:40px}.b2{left:10%}.b1{left:calc(50% - 38px);width:74px}.b5{left:auto;right:10%;width:72px;transform:rotate(6deg) scaleX(-1)}}
 @media(forced-colors:active){.hero h1{color:CanvasText;background:none}}
 /* days */
 .days{align-items:start;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:36px}
@@ -166,7 +166,7 @@ dl{gap:4px}
 @keyframes rock{0%,100%{rotate:-1.6deg;translate:0 -3px}50%{rotate:1.6deg;translate:0 5px}}
 @keyframes nudge{0%,70%,100%{translate:0 0}80%{translate:7px 0}90%{translate:0 0}95%{translate:4px 0}}
 @keyframes wig{0%,100%{rotate:0deg}25%{rotate:-14deg}75%{rotate:14deg}}
-.hero .bot{animation:bob 4.6s ease-in-out infinite}.hero .b2{animation-duration:5.4s;animation-delay:-1.3s}.hero .b3{animation-duration:5s;animation-delay:-2.4s}.hero .b4{animation-duration:4.2s;animation-delay:-.7s}.hero .b5{animation-duration:5.8s;animation-delay:-3.1s}
+.hero .bot{animation:bob 4.6s ease-in-out infinite}.hero .b2{animation-duration:5.4s;animation-delay:-1.3s}.hero .b3{animation-duration:5s;animation-delay:-2.4s}.hero .b4{animation-duration:4.2s;animation-delay:-.7s}.hero .b5{animation-duration:5.8s;animation-delay:-3.1s}.hero .b6{animation-duration:4.8s;animation-delay:-1.9s}
 .bonus img{animation:rock 5.5s ease-in-out infinite;transform-origin:50% 85%}
 .arr{display:inline-block;animation:nudge 3.2s ease-in-out infinite}
 .wall .mail::after{animation:bob 5s ease-in-out infinite}.wall .mail:nth-child(3n+2)::after{animation-duration:4.3s;animation-delay:-1.6s}.wall .mail:nth-child(3n)::after{animation-duration:5.7s;animation-delay:-2.9s}
@@ -182,6 +182,7 @@ dl{gap:4px}
  <img class="bot b3" src="img/mini-b3.webp" width="299" height="300" alt="">
  <img class="bot b4" src="img/mini-b4.webp" width="300" height="210" alt="">
  <img class="bot b5" src="img/mini-b5.webp" width="287" height="300" alt="">
+ <img class="bot b6" src="img/mini-c5.webp" width="300" height="292" alt="">
  <div class="in">
   <p class="pre">The AI-powered campaign intensive:</p>
   <h1>Give me 2 days, and you’ll go from drowning in bot ideas to <span class="nb">planning out 1</span> <span class="nb">revenue-generating</span> marketing campaign from <span class="nb">start to finish</span></h1>
